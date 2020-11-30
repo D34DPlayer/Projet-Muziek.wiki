@@ -14,4 +14,4 @@ Le mécanisme de l'OAuth est le suivant:
 3. L'application doit, à intervalle régulier, mettre à jour la clé d'accès. Sinon, l'application devra recommencer à l'étape 1.
 
 ## Diagramme DB
-![Diagramme DB](https://cdn.discordapp.com/attachments/758587343128494101/780359850609606666/unknown.png)
+![Diagramme DB](https://cdn.discordapp.com/attachments/661016949509193740/782893289736765480/unknown.png)

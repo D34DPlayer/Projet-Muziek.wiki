@@ -1,4 +1,3 @@
-# Travail d'équipe
 Tout d'abord, nous discutons à l'avance sur quoi on va travailler pour éviter les conflits et éviter de faire deux fois la même chose.
 Nous travaillons généralement sur des fonctionnalités bien distinctes pour éviter un maximum les conflits, ce qui nous permet de nous focaliser sur l'implémentation plutôt que sur les conflits.
 

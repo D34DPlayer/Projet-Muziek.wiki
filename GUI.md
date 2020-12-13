@@ -23,5 +23,6 @@ L'interface est composée par les Classes suivantes:
 - Pop-up ajouter chanson. **CARLOS, DONE**
 - Pop-up ajouter album. **CARLOS, WIP**
 - Pop-up ajouter playlist. **CARLOS, WIP**
-- Pop-up générique pour afficher une erreur. **CARLOS, WIP**
+- Pop-up générique pour afficher une erreur. **CARLOS, DONE**
+
 *Pour les pop-ups, il y aura des listes avec les options possibles (avec option d'ajout), ils pourront s'enchaîner, et seront aussi utilisés pour la modification*

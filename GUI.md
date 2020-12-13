@@ -1,0 +1,27 @@
+L'interface graphique aura une organisation semblable à celle du CLI, mais on sautera de commande en commande par un menu sur le côté et en cliquant sur des boutons/liens.
+
+*Mettre à côté qui s'en occupera pour diviser le travail.*
+
+![Apparence GUI](https://github.com/D34DPlayer/Projet-Muziek/blob/master/GUI.png)
+
+L'interface est composée par les Classes suivantes:
+
+- Une fenêtre principale.
+- Un menu sur le côté (avec les "liens" vers les 4 catégories).
+- Un bouton [+] pour ajouter un nouveau élément en fonction de la catégorie où l'on se trouve.
+- Un conteneur dynamique qui affichera une des classes suivantes en fonction des boutons/liens clickés:
+  - Une liste générale des groupes.
+  - Une liste générale des chansons.
+    + Un header avec des options pour filter la liste des chansons.
+  - Une liste générale des albums.
+  - Une liste générale des playlists.
+  - Un affichage détaillé d'un groupe (avec des listes de leurs chansons et albums et option pour modifier)
+  - Un affichage détaillé d'une chanson (avec option pour ajouter à playlist, télécharger/voir endroit de téléchargement et modifier)
+  - Un affichage détaillé d'un album (avec liste des chansons qui s'y trouvent et option pour modifier)
+  - Un affichage détaillé d'une playlist (avec liste des chansons et option pour tout télécharger)
+- Pop-up ajouter groupe.
+- Pop-up ajouter chanson.
+- Pop-up ajouter album.
+- Pop-up ajouter playlist.
+
+*Pour les pop-ups, il y aura des listes avec les options possibles (avec option d'ajout), ils pourront s'enchaîner, et seront aussi utilisés pour la modification*

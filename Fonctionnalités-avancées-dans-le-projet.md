@@ -30,6 +30,8 @@ L21, L44: max with generator.
 
 L42: Dict comprehension with enumerate.
 
+L42: Dict unpacking.
+
 L97: Use of set to remove duplicates.
 
 L138: Regex.
@@ -55,3 +57,19 @@ L485: List slices.
 ## [libs/download/init.py](https://github.com/D34DPlayer/Projet-Muziek/blob/master/libs/downloader/__init__.py)
 
 L20: Class inheritance.
+
+## [libs/youtube_api/init.py](https://github.com/D34DPlayer/Projet-Muziek/blob/master/libs/youtube_api/__init__.py)
+
+Every request: context manager.
+
+L28, L104, ...: List comprehension.
+
+L34: Regex.
+
+L104, 126, ...: Dict unpacking.
+
+## [libs/youtube_api/oauth2.py](https://github.com/D34DPlayer/Projet-Muziek/blob/master/libs/youtube_api/oauth2.py)
+
+L28: Custom Exception
+
+L32, L89: Class inheritance.

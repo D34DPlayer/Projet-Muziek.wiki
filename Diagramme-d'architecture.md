@@ -1,4 +1,4 @@
-![Diagramme d'architecture](https://github.com/D34DPlayer/Projet-Muziek/blob/master/Diagramme%20d'_architecture.png)
+![Diagramme d'architecture](https://github.com/D34DPlayer/Projet-Muziek/blob/master/images/Diagramme_architecture.png)
 
 - L'application utilise une base de données SQLite3 pour stocker les informations nécessaires, dans le code, l'interaction entre les deux se fait via la libraire `database`.
 

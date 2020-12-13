@@ -1,4 +1,4 @@
-![Diagramme UML](https://github.com/D34DPlayer/Projet-Muziek/blob/master/Soundsgood.png)
+![Diagramme UML](https://github.com/D34DPlayer/Projet-Muziek/blob/master/images/Diagramme_UML.png)
 
 ## Explication des liens :
 ### Groupe :

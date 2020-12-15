@@ -15,8 +15,8 @@ L'interface est composée par les Classes suivantes:
     + Un header avec des options pour filtrer la liste des chansons.
   - Une liste générale des albums. **MATHIEU, WIP**
   - Une liste générale des playlists. **MATHIEU, WIP**
-  - Un affichage détaillé d'un groupe (avec des listes de leurs chansons et albums et option pour modifier) **CARLOS, WIP**
-  - Un affichage détaillé d'une chanson (avec option pour ajouter à playlist, télécharger/voir endroit de téléchargement et modifier) **CARLOS, WIP**
+  - Un affichage détaillé d'un groupe (avec des listes de leurs chansons et albums et option pour modifier) **CARLOS, DONE (manque intégration listes)**
+  - Un affichage détaillé d'une chanson (avec option pour ajouter à playlist, télécharger/voir endroit de téléchargement et modifier) **CARLOS, DONE**
   - Un affichage détaillé d'un album (avec liste des chansons qui s'y trouvent et option pour modifier)
   - Un affichage détaillé d'une playlist (avec liste des chansons et option pour tout télécharger)
 - Pop-up ajouter groupe. **CARLOS, DONE**

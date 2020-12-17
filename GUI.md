@@ -10,11 +10,11 @@ L'interface est composée par les Classes suivantes:
 - Un menu sur le côté (avec les "liens" vers les 4 catégories). **MATHIEU, DONE**
 - Un bouton [+] pour ajouter un nouveau élément en fonction de la catégorie où l'on se trouve. **MATHIEU, WIP**
 - Un conteneur dynamique qui affichera une des classes suivantes en fonction des boutons/liens clickés:
-  - Une liste générale des groupes. **MATHIEU, WIP**
-  - Une liste générale des chansons. **MATHIEU, WIP**
+  - Une liste générale des groupes. **MATHIEU, DONE**
+  - Une liste générale des chansons. **MATHIEU, DONE**
     + Un header avec des options pour filtrer la liste des chansons.
-  - Une liste générale des albums. **MATHIEU, WIP**
-  - Une liste générale des playlists. **MATHIEU, WIP**
+  - Une liste générale des albums. **MATHIEU, DONE**
+  - Une liste générale des playlists. **MATHIEU, DONE**
   - Un affichage détaillé d'un groupe (avec des listes de leurs chansons et albums et option pour modifier) **CARLOS, DONE (manque intégration listes)**
   - Un affichage détaillé d'une chanson (avec option pour ajouter à playlist, télécharger/voir endroit de téléchargement et modifier) **CARLOS, DONE**
   - Un affichage détaillé d'un album (avec liste des chansons qui s'y trouvent et option pour modifier) **CARLOS, DONE**

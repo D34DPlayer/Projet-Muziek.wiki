@@ -18,7 +18,7 @@ En tant qu’utilisateur, j’aimerais pouvoir partager mes playlists avec les a
 
 En tant qu’utilisateur, j’aimerais pouvoir télécharger les titres en question avec l’aide des liens YT, pour pouvoir y accéder sans devoir être en ligne.
 
-En tant qu’utilisateur, j’aimerais pouvoir écouter les titres d’une certaine playlist directement sur l’application, pour ne pas devoir bouger vers un service tiers.
+~~En tant qu’utilisateur, j’aimerais pouvoir écouter les titres d’une certaine playlist directement sur l’application, pour ne pas devoir bouger vers un service tiers.~~ *Compliqué sans que l'utilisateur installe un autre reproducteur que l'on puisse controller à distance. HTML5 est une possiblité mais il faudrait avoir un serveur web.*
 
 En tant qu’utilisateur, j’aimerais que les titres téléchargés contiennent les bonnes métadonnées. 
 
@@ -38,6 +38,6 @@ Le partage d’une playlist se fera sous la forme de code JSON, compressé et en
 
 L’outil youtube-dl sera utilisé pour télécharger les chansons depuis YouTube.
 
-L’écoute des chansons téléchargées se fera via [MPD](https://www.musicpd.org/).
+~~L’écoute des chansons téléchargées se fera via [MPD](https://www.musicpd.org/).~~ *MPD est compliqué à mettre en place pour un utilisateur lambda.*
 
 Un système d’autocomplétion des métadonnées (informations sur un titre) pourrait être créé en utilisant des outils tels que [MusicBrainz](https://musicbrainz.org/), [Discogs](https://www.discogs.com/), and [Beatport](https://www.beatport.com/).
